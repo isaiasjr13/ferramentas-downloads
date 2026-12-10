@@ -6,7 +6,7 @@ Este repositório reúne os instaladores para Windows de duas ferramentas desenv
 
 **Seções 2D (secoes-2d).** Gera seções geológicas 2D em DXF, no padrão de prancha do Civil 3D, a partir de três entradas: os traçados das seções, as malhas 3D do modelo geológico (sólidos ou superfícies de contato do Leapfrog, do Micromine e de outros programas) e a topografia. O DXF já sai com o grid, as estacas, as cotas, o título e as camadas em layers separados.
 
-**Corretor de malhas.** Corrige e compatibiliza as malhas 3D do modelo geológico para os programas de cálculo (Slide3, RS3, FLAC3D, Plaxis 3D, FEFLOW e outros). O instalador entra aqui quando a primeira versão for lançada.
+**Corretor de malhas.** Corrige e compatibiliza as malhas 3D do modelo geológico para os programas de cálculo (Slide3, RS3, FLAC3D, Plaxis 3D, FEFLOW e outros). Versão atual: [0.2.0](../../releases/tag/corretor-de-malhas-v0.2.0). Ela exporta também um DXF com as áreas que voltam ao modelador, para abrir no Leapfrog ou no Micromine e corrigir direto na malha.
 
 ## Como baixar e instalar
 
